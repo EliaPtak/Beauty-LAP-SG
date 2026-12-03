@@ -1,0 +1,29 @@
+[build]
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+# Alte Wix-Adressen auf die neuen Seiten umleiten
+[[redirects]]
+  from = "/book-online"
+  to = "/buchen.html"
+  status = 301
+
+[[redirects]]
+  from = "/blank-2"
+  to = "/about.html"
+  status = 301
+
+[[redirects]]
+  from = "/blank-3"
+  to = "/kontakt.html"
+  status = 301
