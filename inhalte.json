@@ -1,0 +1,150 @@
+{
+  "start": {
+    "titel1": "Treat yourself",
+    "titel2": "as you deserve",
+    "text": "Madero Therapie, Massagen, Lash Lifting, Maniküre, Pediküre und Kobido Gesichtsmassage – an der St. Jakobstrasse 52 in St. Gallen."
+  },
+  "selbstliebe": {
+    "text1": "Du bist der wichtigste Mensch in deinem Leben.",
+    "text2": "Behandle dich auch genauso."
+  },
+  "ueber_mich": {
+    "kurz": "Diplomierte Kosmetikerin mit langjähriger Berufserfahrung und Weiterbildung. Der Kundenservice steht bei mir immer im Mittelpunkt.",
+    "absatz1": "Herzlich willkommen! Ich bin Raluca Brustur, diplomierte Kosmetikerin und professionelle Masseurin mit Schwerpunkt auf Maderotherapie und klassischen Massagen. Über die Jahre habe ich viel Erfahrung und Weiterbildung in weiteren Bereichen der Schönheitspflege gesammelt.",
+    "absatz2": "Mein Ziel ist es, Menschen dabei zu unterstützen, sich selbst und ihre Gesundheit zu pflegen – mit Selbstakzeptanz, Zeit und Raum. Der Kundenservice steht für mich immer im Mittelpunkt, und ich teile meine Erfahrung gern mit dir."
+  },
+  "geschichte": {
+    "untertitel": "Engagement für Schönheit und Wohlbefinden",
+    "absatz1": "Beauty Lab bietet einen hochwertigen Service mit spürbaren Ergebnissen. Jede Behandlung wird auf Ihre individuellen Bedürfnisse abgestimmt, damit Sie Ihre Ziele schnell und effektiv erreichen.",
+    "absatz2": "Unser Ziel ist, dass Sie sich wohlfühlen und gut aussehen. Hochprofessionelles Personal und eine einladende Atmosphäre machen Beauty Lab zur ersten Wahl für Ihre Schönheitsbehandlungen."
+  },
+  "zitat": "«Meine Aufgabe ist es nicht, es den Menschen leicht zu machen. Meine Aufgabe ist es, sie besser zu machen.»",
+  "kontakt": {
+    "strasse": "St Jakobstrasse 52",
+    "ort": "St. Gallen, Switzerland",
+    "email": "Hello@yourbeautylabsg.ch",
+    "telefon": "+41 78 233 24 27"
+  },
+  "behandlungen": [
+    {
+      "kategorie": "koerper",
+      "name": "Madero Therapie / Anti Cellulite Massage",
+      "dauer": "1 Std.",
+      "preis": "ab CHF 90",
+      "beschreibung": "Reduzierende und entgiftende Körpermassage.",
+      "anfrage": false
+    },
+    {
+      "kategorie": "koerper",
+      "name": "Gesicht Massage",
+      "dauer": "1 Std.",
+      "preis": "CHF 85",
+      "beschreibung": "Facelifting mit Maderotherapie und Gua-Sha-Technik.",
+      "anfrage": false
+    },
+    {
+      "kategorie": "augen",
+      "name": "Lashlifting",
+      "dauer": "1 Std.",
+      "preis": "CHF 80",
+      "beschreibung": "Wimpernlifting für einen schönen Augenaufschlag – ohne künstliche Wimpern.",
+      "anfrage": true
+    },
+    {
+      "kategorie": "augen",
+      "name": "Browlifting",
+      "dauer": "1 Std.",
+      "preis": "CHF 80",
+      "beschreibung": "Formung der Augenbrauen zur Betonung des Gesichts.",
+      "anfrage": true
+    },
+    {
+      "kategorie": "augen",
+      "name": "Augenbrauen zupfen und färben",
+      "dauer": "25 Min.",
+      "preis": "ab CHF 25",
+      "beschreibung": "Neuformung und Reinigung der Augenbrauen.",
+      "anfrage": false
+    },
+    {
+      "kategorie": "haende",
+      "name": "Maniküre mit Gellack",
+      "dauer": "1 Std. 15 Min.",
+      "preis": "ab CHF 85",
+      "beschreibung": "Maniküre mit Gellack und Russian Maniküre.",
+      "anfrage": true
+    },
+    {
+      "kategorie": "haende",
+      "name": "Gel-Nägel",
+      "dauer": "1 Std. 30 Min.",
+      "preis": "ab CHF 90",
+      "beschreibung": "Russian Maniküre mit Gel für ein gleichmässiges Nagelbild.",
+      "anfrage": true
+    },
+    {
+      "kategorie": "haende",
+      "name": "Mens",
+      "dauer": "30 Min. – 1 Std.",
+      "preis": "ab CHF 60",
+      "beschreibung": "Pflege für Herren-Hände.",
+      "anfrage": false
+    },
+    {
+      "kategorie": "haende",
+      "name": "Express Maniküre",
+      "dauer": "30 Min.",
+      "preis": "CHF 55",
+      "beschreibung": "Schnelle Handpflege.",
+      "anfrage": false
+    },
+    {
+      "kategorie": "fuesse",
+      "name": "Pediküre mit Gellack",
+      "dauer": "1 Std.",
+      "preis": "ab CHF 90",
+      "beschreibung": "",
+      "anfrage": true
+    },
+    {
+      "kategorie": "fuesse",
+      "name": "Pediküre & Fussmassage",
+      "dauer": "1 Std. 10 Min.",
+      "preis": "CHF 115",
+      "beschreibung": "Fusspflege kombiniert mit entspannender Massage.",
+      "anfrage": false
+    },
+    {
+      "kategorie": "fuesse",
+      "name": "Pediküre ohne Lack",
+      "dauer": "50 Min.",
+      "preis": "CHF 80",
+      "beschreibung": "Pediküre ohne Lackierung.",
+      "anfrage": false
+    },
+    {
+      "kategorie": "fuesse",
+      "name": "Nagelspangen / Eingewachsene Nägel",
+      "dauer": "1 Std. 20 Min.",
+      "preis": "CHF 120",
+      "beschreibung": "Behandlung eingewachsener Nägel mit Nagelspangen.",
+      "anfrage": false
+    },
+    {
+      "kategorie": "haende fuesse",
+      "name": "Gellack entfernen Hände/Füsse",
+      "dauer": "20 Min.",
+      "preis": "CHF 30",
+      "beschreibung": "Entfernung von Gellack an Händen oder Füssen.",
+      "anfrage": false
+    },
+    {
+      "kategorie": "haende fuesse",
+      "name": "Nagel Reparatur (pro Nagel)",
+      "dauer": "10 Min.",
+      "preis": "CHF 5",
+      "beschreibung": "Reparatur einzelner Nägel.",
+      "anfrage": false
+    }
+  ]
+}

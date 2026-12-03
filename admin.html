@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Beauty Lab – Inhalte bearbeiten</title>
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+</head>
+<body>
+  <script>window.CMS_MANUAL_INIT = true;</script>
+  <script src="https://unpkg.com/decap-cms@^3.0.0/dist/decap-cms.js"></script>
+  <script>
+    CMS.init({ config: { load_config_file: false,
+      backend: { name: "git-gateway", branch: "main" },
+      locale: "de",
+      media_folder: "uploads", public_folder: "/uploads",
+      collections: [ {"name": "inhalte", "label": "Website-Inhalte", "editor": {"preview": false}, "files": [{"name": "texte", "label": "Texte & Kontakt", "file": "inhalte.json", "fields": [{"name": "start", "label": "Startseite", "widget": "object", "fields": [{"name": "titel1", "label": "Titel (Teil 1)", "widget": "string"}, {"name": "titel2", "label": "Titel (Teil 2, kursiv)", "widget": "string"}, {"name": "text", "label": "Einleitungstext", "widget": "text"}]}, {"name": "selbstliebe", "label": "Selbstliebe", "widget": "object", "fields": [{"name": "text1", "label": "Satz 1", "widget": "text"}, {"name": "text2", "label": "Satz 2 (farbig)", "widget": "text"}]}, {"name": "ueber_mich", "label": "Über mich", "widget": "object", "fields": [{"name": "kurz", "label": "Kurztext Startseite", "widget": "text"}, {"name": "absatz1", "label": "Absatz 1", "widget": "text"}, {"name": "absatz2", "label": "Absatz 2", "widget": "text"}]}, {"name": "geschichte", "label": "Geschichte des Beauty Labs", "widget": "object", "fields": [{"name": "untertitel", "label": "Untertitel", "widget": "string"}, {"name": "absatz1", "label": "Absatz 1", "widget": "text"}, {"name": "absatz2", "label": "Absatz 2", "widget": "text"}]}, {"name": "zitat", "label": "Zitat (Online-Buchung)", "widget": "text"}, {"name": "kontakt", "label": "Kontakt", "widget": "object", "fields": [{"name": "strasse", "label": "Strasse", "widget": "string"}, {"name": "ort", "label": "Ort", "widget": "string"}, {"name": "email", "label": "E-Mail", "widget": "string"}, {"name": "telefon", "label": "Telefon (z. B. +41 78 233 24 27)", "widget": "string"}]}, {"name": "behandlungen", "label": "Behandlungen & Preise", "label_singular": "Behandlung", "widget": "list", "summary": "{{fields.name}} – {{fields.preis}}", "fields": [{"name": "kategorie", "label": "Kategorie", "widget": "select", "options": [{"label": "Körper & Gesicht", "value": "koerper"}, {"label": "Wimpern & Brauen", "value": "augen"}, {"label": "Hände", "value": "haende"}, {"label": "Füsse", "value": "fuesse"}, {"label": "Hände & Füsse", "value": "haende fuesse"}]}, {"name": "name", "label": "Name", "widget": "string"}, {"name": "dauer", "label": "Dauer (z. B. 1 Std.)", "widget": "string"}, {"name": "preis", "label": "Preis (z. B. ab CHF 90)", "widget": "string"}, {"name": "beschreibung", "label": "Beschreibung", "widget": "text", "required": false}, {"name": "anfrage", "label": "Nur auf Anfrage buchbar", "widget": "boolean", "default": false, "required": false}]}]}]} ] } });
+  </script>
+</body>
+</html>

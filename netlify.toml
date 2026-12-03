@@ -7,7 +7,16 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
 
-# Alte Wix-Adressen auf die neuen Seiten umleiten
+[[headers]]
+  for = "/inhalte.json"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[redirects]]
+  from = "/admin"
+  to = "/admin.html"
+  status = 301
+
 [[redirects]]
   from = "/book-online"
   to = "/buchen.html"

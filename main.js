@@ -19,6 +19,7 @@
   ];
   var clock='<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>';
 
+  function renderList(){
   var list=document.getElementById('list');
   if(list){
     list.innerHTML=services.map(function(s){
@@ -28,6 +29,26 @@
         '<div class="meta"><span class="price">'+s.price+'</span><span class="dur">'+clock+s.dur+'</span>'+
         '<a class="book" target="_blank" rel="noopener" href="https://wa.me/'+PHONE+'?text='+txt+'">'+(s.request?'Buchung anfragen':'Buchen')+'</a></div></div>';
     }).join('');
+    var act=document.querySelector('.tab.active'); if(act&&window.blFilter) blFilter(act.dataset.cat);
+  }
+  }
+  renderList();
+  function get(o,path){return path.split('.').reduce(function(a,k){return a&&a[k]},o)}
+  function applyContent(d){
+    document.querySelectorAll('[data-text]').forEach(function(el){var v=get(d,el.getAttribute('data-text')); if(typeof v==='string'&&v.trim()) el.textContent=v});
+    if(d.kontakt){
+      if(d.kontakt.email) document.querySelectorAll('[data-mail]').forEach(function(a){a.textContent=d.kontakt.email;a.href='mailto:'+d.kontakt.email});
+      if(d.kontakt.telefon){var num=d.kontakt.telefon.replace(/[^+\d]/g,'');PHONE=num.replace('+','');
+        document.querySelectorAll('[data-tel]').forEach(function(a){a.textContent=d.kontakt.telefon;a.href='tel:'+num});
+        document.querySelectorAll('a[href^="https://wa.me/"]').forEach(function(a){a.href=a.href.replace(/wa\.me\/\d+/,'wa.me/'+PHONE)});}
+    }
+    if(d.behandlungen&&d.behandlungen.length){
+      services=d.behandlungen.map(function(b){return {cat:b.kategorie,name:b.name,dur:b.dauer,price:b.preis,desc:b.beschreibung||'',request:!!b.anfrage}});
+      renderList();
+    }
+  }
+  if(location.protocol.indexOf('http')===0&&window.fetch){
+    fetch('/inhalte.json',{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).then(function(d){if(d)applyContent(d)}).catch(function(){});
   }
   window.blFilter=function(cat){
     var tabs=document.querySelectorAll('.tab'); if(!tabs.length) return;
