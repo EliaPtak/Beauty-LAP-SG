@@ -7,11 +7,6 @@
     X-Content-Type-Options = "nosniff"
     Referrer-Policy = "strict-origin-when-cross-origin"
 
-[[headers]]
-  for = "/images/*"
-  [headers.values]
-    Cache-Control = "public, max-age=604800"
-
 # Alte Wix-Adressen auf die neuen Seiten umleiten
 [[redirects]]
   from = "/book-online"
